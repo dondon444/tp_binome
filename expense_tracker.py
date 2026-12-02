@@ -48,7 +48,7 @@ def main():
         print("3. Afficher le total")
         print("4. Quitter")
         print("5. Delete an expense")
-        print("6.Shox average")
+        print("6.Show average")
         choice = input("Votre choix : ")
         if choice == "1":
             add_expense()
